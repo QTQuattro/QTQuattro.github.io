@@ -1,8 +1,8 @@
-/* Shelf service worker — shell d870c438b7 */
-const PRECACHE = "shelf-shell-d870c438b7-badges-v9";
+/* Shelf service worker — shell a7b777785e */
+const PRECACHE = "shelf-shell-a7b777785e-badges-v10";
 const POSTERS = 'shelf-posters-v1';
 const POSTER_LIMIT = 64;
-const ASSETS = ["./apple-touch-icon.png","./assets/4k-ultra-hd-B7fQk360.svg","./assets/blu-ray-disc-CId8wQIf.svg","./assets/dvd-logo-CrHRL9K-.svg","./assets/index-B6hULz_b.js","./assets/index-DTR_clIj.css","./data/catalog.json","./favicon.png","./icon-192.png","./icon-512.png","./icon-maskable.png","./index.html","./manifest.webmanifest","./robots.txt"];
+const ASSETS = ["./apple-touch-icon.png","./assets/4k-ultra-hd-Ckgko5Ri.svg","./assets/blu-ray-disc-CId8wQIf.svg","./assets/dvd-logo-CrHRL9K-.svg","./assets/index-DHfg4QmE.css","./assets/index-hM7tLYJb.js","./data/catalog.json","./favicon.png","./icon-192.png","./icon-512.png","./icon-maskable.png","./index.html","./manifest.webmanifest","./robots.txt"];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
