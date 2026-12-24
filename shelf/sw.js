@@ -1,5 +1,5 @@
 /* Shelf service worker — shell a7b777785e */
-const PRECACHE = "shelf-shell-a7b777785e-badges-v10";
+const PRECACHE = "shelf-shell-a7b777785e-sync-20261223";
 const POSTERS = 'shelf-posters-v1';
 const POSTER_LIMIT = 64;
 const ASSETS = ["./apple-touch-icon.png","./assets/4k-ultra-hd-Ckgko5Ri.svg","./assets/blu-ray-disc-CId8wQIf.svg","./assets/dvd-logo-CrHRL9K-.svg","./assets/index-DHfg4QmE.css","./assets/index-hM7tLYJb.js","./data/catalog.json","./favicon.png","./icon-192.png","./icon-512.png","./icon-maskable.png","./index.html","./manifest.webmanifest","./robots.txt"];
